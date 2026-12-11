@@ -1,0 +1,40 @@
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+# Generated feature files
+*.npz
+
+# Python tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dataset videos and original MATLAB data
+data/raw/videos/
+data/raw/matlab/
+*.zip
+
+# Generated feature files
+data/processed/*.npz
+
+# Logs
+*.log
+# TVSum dataset archives
+*.tgz
+*.tar.gz
